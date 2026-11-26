@@ -1,0 +1,717 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-26",
+  "jurisdiction": "JP",
+  "reference_calculator": "https://aibunshouhantei.com",
+  "sources": [
+    "https://aibunshouhantei.com/guides/ai-checker-accuracy-japanese/",
+    "https://aibunshouhantei.com/guides/how-to-remove-ai-tone-japanese/"
+  ],
+  "total_patterns": 88,
+  "patterns": [
+    {
+      "id": "tpl-01",
+      "label": "いかがでしたでしょうか",
+      "weight": 18,
+      "pattern_source": "いかがでしたでしょうか",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "定型の結びを削り、読者が次に取る具体的な1アクションで締める"
+    },
+    {
+      "id": "tpl-02",
+      "label": "本記事では〜解説します",
+      "weight": 15,
+      "pattern_source": "本記事では.{0,28}(?:解説|紹介|説明|お伝え)し(?:ます|ていきます)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「この記事では」の定型導入を避け、読者の具体的な悩みや実例から書き出す"
+    },
+    {
+      "id": "tpl-03",
+      "label": "徹底解説",
+      "weight": 14,
+      "pattern_source": "徹底(?:解説|比較|検証|紹介)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "誇張ぎみな定型見出し語を具体的な検証内容・視点に置き換える"
+    },
+    {
+      "id": "tpl-04",
+      "label": "結論から言うと",
+      "weight": 10,
+      "pattern_source": "結論から(?:言うと|申し上げますと|述べると)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "前置きを削り、結論そのものを1文目に直接書く"
+    },
+    {
+      "id": "tpl-05",
+      "label": "まとめると",
+      "weight": 10,
+      "pattern_source": "(?:^|[。、\\n])まとめると[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "機械的な要約つなぎを省き、最終判断のポイントを端的に述べる"
+    },
+    {
+      "id": "tpl-06",
+      "label": "以上が〜です",
+      "weight": 12,
+      "pattern_source": "以上が.{0,24}(?:解説|紹介|まとめ|ポイント)です",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "形式的な締めを省き、筆者自身の所感や注意点で終える"
+    },
+    {
+      "id": "tpl-07",
+      "label": "参考になれば幸いです",
+      "weight": 16,
+      "pattern_source": "(?:ご)?参考になれば幸い(?:です|に存じます)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "AI定番の結びを避け、実務上の補足や次ステップを具体的に添える"
+    },
+    {
+      "id": "tpl-08",
+      "label": "最後までお読みいただき",
+      "weight": 14,
+      "pattern_source": "最後までお読みいただき(?:ありがとう|感謝)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "テンプレート挨拶を省き、記事固有の結論で締める"
+    },
+    {
+      "id": "tpl-09",
+      "label": "ぜひ試してみてください",
+      "weight": 11,
+      "pattern_source": "ぜひ(?:一度)?(?:試して|取り入れて|活用して|チェックして)みてください",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "汎用的な呼びかけではなく、どの読者が何から始めるとよいか具体化する"
+    },
+    {
+      "id": "tpl-10",
+      "label": "まずはじめに",
+      "weight": 10,
+      "pattern_source": "まず(?:はじめに|最初に)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "冗長な導入接続詞を削って本題に入る"
+    },
+    {
+      "id": "tpl-11",
+      "label": "〜と言えるでしょう",
+      "weight": 14,
+      "pattern_source": "と言えるでしょう",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "曖昧な推量語尾を避け、根拠とともに言い切るか実例を添える"
+    },
+    {
+      "id": "tpl-12",
+      "label": "〜といえるでしょう",
+      "weight": 14,
+      "pattern_source": "といえるでしょう",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「〜といえるでしょう」を具体的な判断表現に書き換える"
+    },
+    {
+      "id": "tpl-13",
+      "label": "〜が期待できます",
+      "weight": 11,
+      "pattern_source": "(?:効果|改善|向上|メリット)?が期待でき(?:ます|るでしょう)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象的な「期待できます」を具体的な変化・仕組みの描写に変える"
+    },
+    {
+      "id": "tpl-14",
+      "label": "〜することが可能です",
+      "weight": 12,
+      "pattern_source": "することが可能です",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "硬い漢語表現を「〜できます」や具体的な動詞へ簡潔化する"
+    },
+    {
+      "id": "tpl-15",
+      "label": "〜することができます",
+      "weight": 11,
+      "pattern_source": "することができます",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "冗長な「〜することができます」を「〜できます」「〜せます」に圧縮する"
+    },
+    {
+      "id": "tpl-16",
+      "label": "〜することが重要です",
+      "weight": 13,
+      "pattern_source": "することが(?:非常に)?重要(?:です|となります|になります)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「重要です」で止めず、やらなかった場合に起きる具体的な失敗例を示す"
+    },
+    {
+      "id": "tpl-17",
+      "label": "〜することが大切です",
+      "weight": 11,
+      "pattern_source": "することが(?:とても)?大切(?:です|になります)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "一般論を避け、実践上の具体的なコツに言い換える"
+    },
+    {
+      "id": "tpl-18",
+      "label": "〜することが求められます",
+      "weight": 12,
+      "pattern_source": "することが求められ(?:ます|ています)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "受身の評論調を避け、主語（誰が何をするか）を明確にする"
+    },
+    {
+      "id": "tpl-19",
+      "label": "〜が不可欠です",
+      "weight": 12,
+      "pattern_source": "が(?:必要)?不可欠(?:です|となります)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "大げさな定型述語を日常的なビジネス表現へ和らげる"
+    },
+    {
+      "id": "tpl-20",
+      "label": "〜に繋がります",
+      "weight": 10,
+      "pattern_source": "(?:に|へと)(?:繋がり|つながり)ます",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "因果をぼかす「繋がります」ではなく具体的な結果を書く"
+    },
+    {
+      "id": "tpl-21",
+      "label": "〜に寄与します",
+      "weight": 13,
+      "pattern_source": "に寄与し(?:ます|ています)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "翻訳調の硬い語彙を自然な日本語動詞に置き換える"
+    },
+    {
+      "id": "tpl-22",
+      "label": "〜をもたらします",
+      "weight": 12,
+      "pattern_source": "をもたらし(?:ます|てくれます)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "英語 \"bring/deliver\" 直訳調を避け、自然な動作表現に変える"
+    },
+    {
+      "id": "tpl-23",
+      "label": "〜を最大化します",
+      "weight": 13,
+      "pattern_source": "を最大化し(?:ます|ましょう)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「最大化」など抽象語を具体的な数値目標や改善幅に言い換える"
+    },
+    {
+      "id": "tpl-24",
+      "label": "〜を実現します",
+      "weight": 10,
+      "pattern_source": "を実現し(?:ます|ています)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「実現します」を多用せず、実際にどう変わるかを具体的に描写する"
+    },
+    {
+      "id": "tpl-25",
+      "label": "〜をサポートします",
+      "weight": 9,
+      "pattern_source": "をサポートし(?:ます|てくれます)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "曖昧なカタカナ語を具体的な支援内容に書き換える"
+    },
+    {
+      "id": "tpl-26",
+      "label": "〜に最適です",
+      "weight": 9,
+      "pattern_source": "に最適(?:です|な選択肢)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「最適」を連発せず、向いている条件・向かない条件を並べる"
+    },
+    {
+      "id": "tpl-27",
+      "label": "〜と言えるのではないでしょうか",
+      "weight": 15,
+      "pattern_source": "と言えるのではないでしょうか",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "回りくどい反語語尾を簡潔な断言または根拠提示に変える"
+    },
+    {
+      "id": "tpl-28",
+      "label": "〜が挙げられます",
+      "weight": 11,
+      "pattern_source": "(?:などが|が)挙げられます",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "列挙テンプレート語尾を減らし、最も重要な1点を掘り下げる"
+    },
+    {
+      "id": "tpl-29",
+      "label": "〜となっています",
+      "weight": 9,
+      "pattern_source": "となって(?:います|おります)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「〜となっています」の連続を避け「〜です」「〜します」と混ぜる"
+    },
+    {
+      "id": "tpl-30",
+      "label": "〜ではないでしょうか",
+      "weight": 10,
+      "pattern_source": "ではないでしょうか",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "読者への同意誘導を減らし、事実ベースで語る"
+    },
+    {
+      "id": "tpl-31",
+      "label": "さらに、",
+      "weight": 9,
+      "pattern_source": "(?:^|[。\\n])さらに[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「さらに、」の連発を避け、前の文との論理関係に合わせて自然に繋ぐ"
+    },
+    {
+      "id": "tpl-32",
+      "label": "また、",
+      "weight": 7,
+      "pattern_source": "(?:^|[。\\n])また[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "文頭の「また、」が続く場合は文を統合するか具体例で繋ぐ"
+    },
+    {
+      "id": "tpl-33",
+      "label": "一方で、",
+      "weight": 10,
+      "pattern_source": "(?:^|[。\\n])一方で[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "機械的な対比構成「一方で、」の多用を抑える"
+    },
+    {
+      "id": "tpl-34",
+      "label": "したがって、",
+      "weight": 12,
+      "pattern_source": "(?:^|[。\\n])したがって[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "論文調の接続詞をWeb記事向けの自然なつなぎに変える"
+    },
+    {
+      "id": "tpl-35",
+      "label": "そのため、",
+      "weight": 7,
+      "pattern_source": "(?:^|[。\\n])そのため[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「そのため、」の反復を減らし因果を一文で表現する"
+    },
+    {
+      "id": "tpl-36",
+      "label": "加えて、",
+      "weight": 11,
+      "pattern_source": "(?:^|[。\\n])加えて[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「加えて、」の連続使用を避け、情報の優先度をつけて整理する"
+    },
+    {
+      "id": "tpl-37",
+      "label": "それだけでなく、",
+      "weight": 12,
+      "pattern_source": "それだけでなく[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "英語 \"Not only that,\" 直訳調の接続詞を避ける"
+    },
+    {
+      "id": "tpl-38",
+      "label": "それに加えて、",
+      "weight": 12,
+      "pattern_source": "それに加えて[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "冗長な追加接続詞を省く"
+    },
+    {
+      "id": "tpl-39",
+      "label": "このように、",
+      "weight": 10,
+      "pattern_source": "(?:^|[。\\n])このように[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "各段落末の「このように、」まとめ癖を削る"
+    },
+    {
+      "id": "tpl-40",
+      "label": "つまり、",
+      "weight": 8,
+      "pattern_source": "(?:^|[。\\n])つまり[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "言い換えの連続を避け、最初から分かりやすい一文にまとめる"
+    },
+    {
+      "id": "tpl-41",
+      "label": "なぜなら〜からです",
+      "weight": 11,
+      "pattern_source": "なぜなら.{0,60}からです",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "教科書的な「なぜなら〜からです」構文の反復を減らす"
+    },
+    {
+      "id": "tpl-42",
+      "label": "特に、",
+      "weight": 7,
+      "pattern_source": "(?:^|[。\\n])特に[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "文頭「特に、」の多用を抑える"
+    },
+    {
+      "id": "tpl-43",
+      "label": "具体的には、",
+      "weight": 8,
+      "pattern_source": "(?:^|[。\\n])具体的には[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「具体的には、」を省いて直接具体例を書き出す"
+    },
+    {
+      "id": "tpl-44",
+      "label": "結果として、",
+      "weight": 10,
+      "pattern_source": "(?:^|[。\\n])結果として[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "翻訳調の「結果として、」を減らす"
+    },
+    {
+      "id": "tpl-45",
+      "label": "言い換えれば、",
+      "weight": 11,
+      "pattern_source": "(?:^|[。\\n])言い換えれば[、,]",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "冗長な再説明を避ける"
+    },
+    {
+      "id": "tpl-46",
+      "label": "重要なポイントです",
+      "weight": 13,
+      "pattern_source": "重要なポイント(?:です|になります|と言えます)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「重要なポイント」というラベルを省き、中身を直接語る"
+    },
+    {
+      "id": "tpl-47",
+      "label": "大きな魅力です",
+      "weight": 11,
+      "pattern_source": "大きな(?:魅力|メリット|強み|特徴)(?:です|と言えます)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象評価を削り、使用シーンでの具体的な利便性を書く"
+    },
+    {
+      "id": "tpl-48",
+      "label": "見逃せないポイント",
+      "weight": 13,
+      "pattern_source": "見逃せない(?:ポイント|特徴|魅力)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "決まり文句の煽りを避け、具体的な差別化要素を書く"
+    },
+    {
+      "id": "tpl-49",
+      "label": "多角的な視点",
+      "weight": 14,
+      "pattern_source": "多角的な(?:視点|アプローチ|観点)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象的な「多角的」ではなく、どの2〜3の観点かを明示する"
+    },
+    {
+      "id": "tpl-50",
+      "label": "包括的な",
+      "weight": 14,
+      "pattern_source": "包括的(?:な|に)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "英語 \"comprehensive\" 直訳語を「全体を通した」「一通りの」等へ置換"
+    },
+    {
+      "id": "tpl-51",
+      "label": "シームレスな",
+      "weight": 13,
+      "pattern_source": "シームレス(?:な|に)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "AI定番カタカナ語を「途切れなく」「手間なく」等へ言い換える"
+    },
+    {
+      "id": "tpl-52",
+      "label": "画期的な",
+      "weight": 12,
+      "pattern_source": "画期的(?:な|に)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象的な賞賛語を避け、従来品との違いを事実で示す"
+    },
+    {
+      "id": "tpl-53",
+      "label": "革新的な",
+      "weight": 13,
+      "pattern_source": "革新的(?:な|に)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "大げさな修飾語を削り、具体的な仕組みを説明する"
+    },
+    {
+      "id": "tpl-54",
+      "label": "洗練された",
+      "weight": 11,
+      "pattern_source": "洗練された(?:デザイン|機能|体験|印象)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象形容詞を素材・色・サイズ感など具体的な描写に変える"
+    },
+    {
+      "id": "tpl-55",
+      "label": "現代社会において",
+      "weight": 16,
+      "pattern_source": "現代(?:社会)?において",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "AI論文調の広すぎる枕詞を削る"
+    },
+    {
+      "id": "tpl-56",
+      "label": "近年、〜が注目されています",
+      "weight": 15,
+      "pattern_source": "近年[、,]?.{0,24}(?:注目|人気|関心)が(?:集まって|高まって)います",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「近年注目されています」の定型導入を最新の事実・データに置換する"
+    },
+    {
+      "id": "tpl-57",
+      "label": "急速に普及しています",
+      "weight": 13,
+      "pattern_source": "急速に(?:普及|進化|拡大)して(?:います|おり)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象的な時代背景説明を省く"
+    },
+    {
+      "id": "tpl-58",
+      "label": "多種多様な",
+      "weight": 11,
+      "pattern_source": "多種多様な",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "具体的なバリエーション数や種類名に書き換える"
+    },
+    {
+      "id": "tpl-59",
+      "label": "さまざまなニーズに対応",
+      "weight": 13,
+      "pattern_source": "(?:様々|さまざま)なニーズに(?:対応|応え)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "誰のどんな困りごとに対応するか1〜2例に絞って書く"
+    },
+    {
+      "id": "tpl-60",
+      "label": "バランスが重要です",
+      "weight": 12,
+      "pattern_source": "バランス(?:が重要|を保つこと|の取れた)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "無難な「バランス論」を具体比率や優先順位に落とす"
+    },
+    {
+      "id": "tpl-61",
+      "label": "最大限に引き出す",
+      "weight": 13,
+      "pattern_source": "最大限に(?:引き出|活用|活か)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "誇張ぎみな定型句を具体的な使い方・手順に言い換える"
+    },
+    {
+      "id": "tpl-62",
+      "label": "ワンランク上の",
+      "weight": 11,
+      "pattern_source": "ワンランク上の",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "広告AIの常套句を避け、具体的な品質差を示す"
+    },
+    {
+      "id": "tpl-63",
+      "label": "日々の生活をより豊かに",
+      "weight": 15,
+      "pattern_source": "(?:日々|毎日)の(?:生活|暮らし)を(?:より)?豊かに",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象的なライフスタイル定型句を具体的な時短・快適体験に変える"
+    },
+    {
+      "id": "tpl-64",
+      "label": "新たな可能性を切り開く",
+      "weight": 16,
+      "pattern_source": "新たな可能性を(?:切り開|広げ)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "翻訳調のスローガンを避け、実務上の具体的な変化を書く"
+    },
+    {
+      "id": "tpl-65",
+      "label": "一歩先を行く",
+      "weight": 12,
+      "pattern_source": "一歩先を行く",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象表現を具体的な優位点に言い換える"
+    },
+    {
+      "id": "tpl-66",
+      "label": "〜の鍵となります",
+      "weight": 13,
+      "pattern_source": "(?:成功)?の鍵と(?:なり|なってい)ます",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "英語 \"is the key to\" 直訳調を避け自然な日本語にする"
+    },
+    {
+      "id": "tpl-67",
+      "label": "〜において重要な役割を果たします",
+      "weight": 16,
+      "pattern_source": "重要な役割を果たし(?:ます|ています)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "英語 \"plays an important role\" 直訳調を具体的な働きに言い換える"
+    },
+    {
+      "id": "tpl-68",
+      "label": "〜と言っても過言ではありません",
+      "weight": 14,
+      "pattern_source": "と言っても過言ではありません",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "古風かつAI頻出の誇張表現を事実ベースの表現に変える"
+    },
+    {
+      "id": "tpl-69",
+      "label": "〜に他なりません",
+      "weight": 13,
+      "pattern_source": "に他なりません",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "硬すぎる強調語尾を自然な文体に直す"
+    },
+    {
+      "id": "tpl-70",
+      "label": "〜を念頭に置く",
+      "weight": 12,
+      "pattern_source": "を念頭に(?:置い|おく)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「〜を意識して」「〜を前提に」など自然な表現に変える"
+    },
+    {
+      "id": "tpl-71",
+      "label": "以下の3つのポイント",
+      "weight": 12,
+      "pattern_source": "以下の[0-9０-９一二三四五]+つの(?:ポイント|理由|特徴|メリット)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "定型の「以下のNつのポイント」導入に頼りすぎない"
+    },
+    {
+      "id": "tpl-72",
+      "label": "メリットとデメリット",
+      "weight": 9,
+      "pattern_source": "メリットとデメリット(?:を|について)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "機械的な両論併記ではなく、実際の利用者が迷う論点に絞る"
+    },
+    {
+      "id": "tpl-73",
+      "label": "注意点として挙げられます",
+      "weight": 12,
+      "pattern_source": "注意点として(?:挙げられ|覚えておき)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "具体的な失敗ケースとして直接伝える"
+    },
+    {
+      "id": "tpl-74",
+      "label": "〜という声が多く聞かれます",
+      "weight": 13,
+      "pattern_source": "という(?:声|意見)が多く(?:聞かれ|寄せられ)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "出典のない「多く聞かれます」を避け、実測や一次情報を記載する"
+    },
+    {
+      "id": "tpl-75",
+      "label": "多くの人から支持されています",
+      "weight": 12,
+      "pattern_source": "多くの(?:人|方|ユーザー)から(?:支持|愛用|評価)されて",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "根拠不明の一般化を避け、具体的な利用層や特徴を示す"
+    },
+    {
+      "id": "tpl-76",
+      "label": "選ぶ際のポイント",
+      "weight": 9,
+      "pattern_source": "選ぶ際の(?:ポイント|コツ|基準)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "記事固有の具体的な選定条件に見出しを絞る"
+    },
+    {
+      "id": "tpl-77",
+      "label": "自分に合った〜を見つける",
+      "weight": 11,
+      "pattern_source": "自分に合った.{0,14}(?:見つけ|選ぶこと)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "誰にでも当てはまる一般論を避け、タイプ別の推奨を明記する"
+    },
+    {
+      "id": "tpl-78",
+      "label": "検討してみてはいかがでしょうか",
+      "weight": 15,
+      "pattern_source": "検討してみてはいかがでしょうか",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "AI記事定番の柔らかい締めを削り、明確な判断材料を残す"
+    },
+    {
+      "id": "tpl-79",
+      "label": "ぜひ活用してみてください",
+      "weight": 12,
+      "pattern_source": "ぜひ(?:ご)?活用(?:ください|してみてください)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "汎用クロージングを具体的な活用手順に言い換える"
+    },
+    {
+      "id": "tpl-80",
+      "label": "〜が魅力的です",
+      "weight": 10,
+      "pattern_source": "が魅力的(?:です|な点)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "抽象的な「魅力的」ではなく、具体的なスペックや使用感を書く"
+    },
+    {
+      "id": "tpl-81",
+      "label": "〜という特徴があります",
+      "weight": 10,
+      "pattern_source": "という特徴があり(?:ます|、)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「〜という特徴があります」の連続を避け動詞で直接言い切る"
+    },
+    {
+      "id": "tpl-82",
+      "label": "〜することも忘れてはいけません",
+      "weight": 13,
+      "pattern_source": "することも忘れてはいけません",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "説教調のAI定型句を避け、実務上のチェック項目として書く"
+    },
+    {
+      "id": "tpl-83",
+      "label": "〜に配慮された設計",
+      "weight": 12,
+      "pattern_source": "に配慮された(?:設計|仕様|処方)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "具体的にどの成分・構造がどう配慮されているか示す"
+    },
+    {
+      "id": "tpl-84",
+      "label": "高いパフォーマンスを発揮",
+      "weight": 13,
+      "pattern_source": "高いパフォーマンスを発揮",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "英語直訳調を避け、具体的な成果・使い勝手で語る"
+    },
+    {
+      "id": "tpl-85",
+      "label": "〜の選択肢の一つとして",
+      "weight": 12,
+      "pattern_source": "(?:有力な)?選択肢の一つ(?:です|として)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "無難な逃げ表現を具体比較に置き換える"
+    },
+    {
+      "id": "tpl-86",
+      "label": "総合的に判断すると",
+      "weight": 13,
+      "pattern_source": "総合的に(?:判断|評価|見る)すると",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「総合的に」を削り、決め手となる1軸を明示する"
+    },
+    {
+      "id": "tpl-87",
+      "label": "〜だけでなく、〜も兼ね備えて",
+      "weight": 12,
+      "pattern_source": "だけでなく[、,]?.{0,25}も兼ね備え",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "「〜だけでなく〜も兼ね備えています」構文の連発を抑える"
+    },
+    {
+      "id": "tpl-88",
+      "label": "〜を徹底サポート",
+      "weight": 12,
+      "pattern_source": "を徹底(?:サポート|ケア|アプローチ)",
+      "pattern_flags": "g",
+      "rewrite_hint_ja": "広告AIの常套語を具体的な機能・手順に書き換える"
+    }
+  ]
+}

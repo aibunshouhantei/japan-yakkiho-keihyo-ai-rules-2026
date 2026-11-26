@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this reference dataset or calculation module, please cite it as below."
+title: "japan-yakkiho-keihyo-ai-rules-2026"
+version: "2026.1.0"
+date-released: "2026-11-26"
+license: MIT
+url: "https://aibunshouhantei.com/"
+repository-code: "https://github.com/aibunshouhantei/japan-yakkiho-keihyo-ai-rules-2026"
+authors:
+  - name: "AIBunshouHantei Maintainers"
+keywords:
+  - open-data
+  - calculation-engine
+  - ja
+abstract: "Open reference dataset (JSON/CSV) and zero-dependency ESM calculation formulas published by AIBunshouHantei (aibunshouhantei.com, 2026 benchmarks)."

@@ -1,0 +1,38 @@
+{
+  "title": "japan-yakkiho-keihyo-ai-rules-2026: 2026 Open Reference Dataset & Calculation Engine (JP)",
+  "upload_type": "dataset",
+  "publication_date": "2026-11-26",
+  "version": "2026.1.0",
+  "language": "jpn",
+  "description": "Open structured reference datasets (JSON/CSV) and zero-dependency ESM calculation formulas published by AIBunshouHantei (aibunshouhantei.com) for JP (2026 official benchmarks). Interactive browser calculator (free, no registration): https://aibunshouhantei.com/",
+  "creators": [
+    {
+      "name": "AIBunshouHantei Maintainers",
+      "type": "Organization",
+      "affiliation": "AIBunshouHantei"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "open-data",
+    "ja",
+    "2026",
+    "aibunshouhantei.com",
+    "calculation-engine"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://aibunshouhantei.com/",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/aibunshouhantei/japan-yakkiho-keihyo-ai-rules-2026",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

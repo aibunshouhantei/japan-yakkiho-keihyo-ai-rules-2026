@@ -1,0 +1,2593 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-26",
+  "jurisdiction": "JP",
+  "reference_calculator": "https://aibunshouhantei.com",
+  "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/0000179263.pdf"
+  ],
+  "disclaimer": "Public guideline reference screening dataset only; not legal advice under Attorney Act Article 72.",
+  "total_rules": 160,
+  "rules": [
+    {
+      "id": "yk-c01",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "シミが?(?:完全に)?(?:消える|消えます|なくなる|薄くなる|取れる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "既存シミの消失・薄化は化粧品の56効能の範囲を超えます。",
+      "safe_alternatives": [
+        "日やけによるシミ・そばかすを防ぐ（※薬用美白の場合）",
+        "メーキャップ効果により肌の色ムラをカバーし明るい印象へ"
+      ]
+    },
+    {
+      "id": "yk-c02",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "シミ(?:消し|除去|撃退|改善|解消|治療)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「シミ消し・改善」は医薬品的な治療効果の標榜に該当します。",
+      "safe_alternatives": [
+        "乾燥によるくすみを防ぎ、透明感のある肌印象へ導く",
+        "メーキャップ効果でシミを目立ちにくくする"
+      ]
+    },
+    {
+      "id": "yk-c03",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:頑固な)?シワが?(?:消える|なくなる|伸びる|改善|解消|治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "一般化粧品でシワの改善・消失をうたうことはできません（乾燥小ジワは効能評価試験済のみ）。",
+      "safe_alternatives": [
+        "乾燥による小ジワを目立たなくする（※効能評価試験済みの場合）",
+        "うるおいを与え、ハリのあるなめらかな肌へ整える"
+      ]
+    },
+    {
+      "id": "yk-c04",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "ほうれい線が?(?:消える|薄くなる|改善|解消|なくなる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "ほうれい線の改善・消失は化粧品の効能範囲外です。",
+      "safe_alternatives": [
+        "年齢に応じたうるおいケアで、引き締まった肌印象へ",
+        "乾燥しやすい口元にハリとツヤを与える"
+      ]
+    },
+    {
+      "id": "yk-c05",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "たるみ(?:解消|改善|引き上げ|リフトアップ|なくなる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "たるみの物理的解消・改善は化粧品の範囲を超えます。",
+      "safe_alternatives": [
+        "肌にハリを与え、引き締まった印象へ整える",
+        "うるおいによりキメを整え、すこやかな肌を保つ"
+      ]
+    },
+    {
+      "id": "yk-c06",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "肌が?(?:若返る|若返り|マイナス[0-9０-９]+歳肌)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「若返り」「−○歳肌」は身体の老化を逆行させる表現として原則NGです。",
+      "safe_alternatives": [
+        "年齢に応じたお手入れ（エイジングケア）としてうるおいを与える",
+        "ハリ・ツヤのあるいきいきとした肌印象を目指す"
+      ]
+    },
+    {
+      "id": "yk-c07",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:アンチエイジング|老化防止|老化を防ぐ|老化を遅らせる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「アンチエイジング」「老化防止」は加齢変化の阻止を暗示するためNGです。",
+      "safe_alternatives": [
+        "年齢に応じたうるおいケア（エイジングケア）",
+        "年齢サインが気になり始めた肌にハリを与える"
+      ]
+    },
+    {
+      "id": "yk-c08",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:真皮|肌の奥深く|細胞の奥|基底層|深部)(?:まで|へ)?(?:浸透|届く|到達)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "化粧品の浸透表現は「角質層まで」に限られます。真皮・細胞レベルはNGです。",
+      "safe_alternatives": [
+        "角質層のすみずみまでうるおいが浸透する",
+        "乾燥した角質層へみずみずしくなじむ"
+      ]
+    },
+    {
+      "id": "yk-c09",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "medium",
+      "pattern_source": "肌の奥(?:まで|へ)?(?:浸透|届く)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「肌の奥」は注釈がない場合、角質層を超える浸透と誤認されやすく要注意です。",
+      "safe_alternatives": [
+        "角質層のすみずみまで浸透（※角質層まで）",
+        "角質層へしっかりうるおいを届ける"
+      ]
+    },
+    {
+      "id": "yk-c10",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "細胞(?:レベルで)?(?:再生|活性化|修復|生まれ変わ)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "細胞の再生・活性化は医薬品的効能の標榜にあたりNGです。",
+      "safe_alternatives": [
+        "キメを整え、すこやかな肌状態を保つ",
+        "乾燥による乱れを防ぎ、なめらかな肌へ導く"
+      ]
+    },
+    {
+      "id": "yk-c11",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "ターンオーバー(?:を促進|を整える|を正常化|を早める)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "生理機能であるターンオーバーの促進・正常化は化粧品では標榜できません。",
+      "safe_alternatives": [
+        "古い角質をやさしく洗い流し、なめらかな肌へ整える",
+        "毎日のスキンケアでキメの整ったすこやかな肌を保つ"
+      ]
+    },
+    {
+      "id": "yk-c12",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "コラーゲン(?:を生成|が増える|産生を促進|を復活)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "体内でのコラーゲン生成促進は化粧品の効能範囲外です。",
+      "safe_alternatives": [
+        "保湿成分としてコラーゲンを配合し、肌にハリを与える",
+        "うるおいを補い、ふっくらとした肌印象へ導く"
+      ]
+    },
+    {
+      "id": "yk-c13",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "メラニン(?:を分解|を破壊|を排出|を消す)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "メラニンの分解・破壊は医薬品的表現にあたりNGです。",
+      "safe_alternatives": [
+        "メラニンの生成を抑え、シミ・そばかすを防ぐ（※薬用美白有効成分配合時）",
+        "日やけ後の乾燥を防ぎ、明るい肌印象を保つ"
+      ]
+    },
+    {
+      "id": "yk-c14",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:肌が|地肌が|顔が)(?:白くなる|トーンアップして白く|漂白)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "地肌自体が白くなるという表現はNGです（メーキャップ効果を除く）。",
+      "safe_alternatives": [
+        "メーキャップ効果によりワントーン明るい印象に見せる",
+        "乾燥によるくすみを防ぎ、透明感のある肌へ整える"
+      ]
+    },
+    {
+      "id": "yk-c15",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "medium",
+      "pattern_source": "美白(?:効果|になる|へ導く|ケア)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "一般化粧品での「美白」単体使用はNG。医薬部外品でも定義注釈が必要です。",
+      "safe_alternatives": [
+        "メラニンの生成を抑え、シミ・そばかすを防ぐ（※薬用美白の定義明記）",
+        "うるおいを与え、ツヤと透明感のある肌印象へ（※一般化粧品）"
+      ]
+    },
+    {
+      "id": "yk-c16",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "ニキビ(?:が治る|を治す|を治療|を消す|撃退|完治)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "ニキビの「治療・治癒」は化粧品の範囲を超えます（予防のみ可）。",
+      "safe_alternatives": [
+        "肌を清潔に保ち、ニキビ・あせもを防ぐ（※薬用・洗浄料の表現範囲内）",
+        "余分な皮脂を洗い流し、すこやかな肌を保つ"
+      ]
+    },
+    {
+      "id": "yk-c17",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "ニキビ跡(?:が消える|を消す|改善|薄くなる|治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "ニキビ跡の改善・消失は化粧品の効能範囲外です。",
+      "safe_alternatives": [
+        "乾燥を防ぎ、キメの整ったなめらかな肌へ導く",
+        "メーキャップ効果で肌の凹凸や赤みを自然にカバーする"
+      ]
+    },
+    {
+      "id": "yk-c18",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "アトピー(?:が治る|に効く|改善|治療|対策)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "特定疾患名（アトピー性皮膚炎）への効能標榜は薬機法違反です。",
+      "safe_alternatives": [
+        "乾燥しやすいデリケートな肌をうるおいで守る",
+        "肌荒れを防ぎ、すこやかな状態を保つ低刺激設計"
+      ]
+    },
+    {
+      "id": "yk-c19",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "敏感肌(?:を治す|が改善|を根本解決)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "肌質自体の治療・改善の標榜はNGです。",
+      "safe_alternatives": [
+        "乾燥しがちな肌をやさしく保湿し、保護する",
+        "パッチテスト済みでデリケートな肌にも使いやすい処方"
+      ]
+    },
+    {
+      "id": "yk-c20",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "毛穴(?:が消える|がなくなる|を閉じる|を引き締めて小さく|撃退)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "毛穴そのものを消す・構造的に閉じる表現はNGです（洗浄・メーキャップ効果を除く）。",
+      "safe_alternatives": [
+        "毛穴の汚れをすっきり洗い流し、目立ちにくいなめらかな肌へ",
+        "うるおいを与えキメを整えることで、毛穴の目立ちにくい肌印象へ"
+      ]
+    },
+    {
+      "id": "yk-c21",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "黒ずみ(?:を解消|が消える|を完全に除去)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "皮膚色素沈着としての黒ずみ解消はNGです（汚れの洗浄除去は可）。",
+      "safe_alternatives": [
+        "毛穴に詰まった汚れや古い角質を洗い落とす",
+        "洗顔によりざらつき・汚れを取り除き、クリアな印象の肌へ"
+      ]
+    },
+    {
+      "id": "yk-c22",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "くすみ(?:を改善|を解消|が消える)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "血行不良など生理的くすみの改善はNGです（乾燥・汚れ由来に限定）。",
+      "safe_alternatives": [
+        "乾燥によるくすみ印象を防ぎ、明るいツヤ肌へ導く",
+        "古い角質や汚れを洗い流し、透き通るような肌印象へ"
+      ]
+    },
+    {
+      "id": "yk-c23",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "クマ(?:が消える|を解消|改善|治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "目の下のクマの生理的解消は化粧品の範囲外です。",
+      "safe_alternatives": [
+        "乾燥しやすい目元にうるおいとハリを与える",
+        "メーキャップ効果で目元の影を明るくカバーする"
+      ]
+    },
+    {
+      "id": "yk-c24",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "赤み(?:を消す|が治る|を治療|を抑えて改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "炎症性の赤みを治す表現は医薬品的効能にあたります。",
+      "safe_alternatives": [
+        "肌荒れを防ぎ、すこやかな肌状態を保つ",
+        "グリーン系コントロールカラー等のメーキャップ効果で赤みを補整する"
+      ]
+    },
+    {
+      "id": "yk-c25",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "炎症(?:を抑える|を鎮める|を治す|改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「炎症を抑える・治す」は一般化粧品では標榜できません。",
+      "safe_alternatives": [
+        "肌荒れを防ぎ、すこやかに整える",
+        "乾燥によるゆらぎ肌をうるおいでやさしく保護する"
+      ]
+    },
+    {
+      "id": "yk-c26",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "バリア機能(?:を修復|を回復|を再生|を高める)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "生理機能であるバリア機能の修復・回復はNGです（保湿による保護は可）。",
+      "safe_alternatives": [
+        "うるおいを与え、乾燥から肌を守る",
+        "角質層を保湿して外部の乾燥刺激から肌を保護する"
+      ]
+    },
+    {
+      "id": "yk-c27",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "肌質(?:改善|が変わる|を根本から変える|再生)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "肌質自体の根本的変化・改善は化粧品の効能範囲外です。",
+      "safe_alternatives": [
+        "毎日の保湿ケアでキメの整ったすこやかな肌を保つ",
+        "乾燥を防ぎ、なめらかな手触りの肌へ導く"
+      ]
+    },
+    {
+      "id": "yk-c28",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "皮膚(?:再生|修復|治療|の生まれ変わり)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "皮膚組織の再生・修復は医薬品・医療行為の領域です。",
+      "safe_alternatives": [
+        "乾燥によるカサつきを防ぎ、肌をすこやかに保つ",
+        "角質層にうるおいを補い、なめらかな肌へ整える"
+      ]
+    },
+    {
+      "id": "yk-c29",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "発毛(?:効果|を促進|する|実感)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「発毛」は第1類医薬品のみの効能であり、化粧品・医薬部外品（育毛剤）では厳禁です。",
+      "safe_alternatives": [
+        "頭皮をすこやかに保ち、ハリ・コシのある髪へ整える（※化粧品）",
+        "毛髪・頭皮の環境を整え、抜け毛を防ぐ（※医薬部外品育毛剤の場合）"
+      ]
+    },
+    {
+      "id": "yk-c30",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "髪が?(?:生える|増える|復活する|濃くなる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "髪が生える・増えるという表現は発毛効果の標榜となり薬機法違反です。",
+      "safe_alternatives": [
+        "根元からふんわり立ち上がるボリューム感のある仕上がりへ",
+        "頭皮を清潔に保ち、ハリ・コシのあるすこやかな髪へ導く"
+      ]
+    },
+    {
+      "id": "yk-c31",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "薄毛(?:を改善|が治る|解消|治療|克服)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "薄毛の治療・改善は化粧品では標榜できません。",
+      "safe_alternatives": [
+        "頭皮にうるおいを与え、すこやかな頭皮環境を保つ",
+        "スタイリングによりふんわり豊かな印象に見せる"
+      ]
+    },
+    {
+      "id": "yk-c32",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "白髪が?(?:黒くなる|減る|治る|改善|生えなくなる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "白髪が黒髪に戻る・減るという表現はNGです（染毛による着色のみ可）。",
+      "safe_alternatives": [
+        "染毛料により白髪を自然な色合いに染め上げる",
+        "ツヤを与え、若々しい印象のヘアスタイルに整える"
+      ]
+    },
+    {
+      "id": "yk-c33",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "まつ毛が?(?:伸びる|増える|生える|長くなる|育毛)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "まつ毛の伸長・発毛は化粧品の効能範囲外です（ハリ・コシ付与のみ可）。",
+      "safe_alternatives": [
+        "まつ毛にハリ・コシを与え、すこやかに保つ",
+        "メーキャップ効果により長く印象的なまつ毛に見せる"
+      ]
+    },
+    {
+      "id": "yk-c34",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "バストアップ|胸が大きくなる|豊胸",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "クリーム等によるバストアップ・豊胸は身体構造の変化をうたう違反表現です。",
+      "safe_alternatives": [
+        "デコルテ・バスト周りの肌にうるおいとハリを与える",
+        "乾燥しがちな肌をなめらかに整えるボディケア"
+      ]
+    },
+    {
+      "id": "yk-c35",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "小顔(?:になる|効果|を実現)|顔が小さくなる",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "化粧品単体で顔が小さくなる表現はNGです（メーキャップやマッサージ併用でも誤認注意）。",
+      "safe_alternatives": [
+        "肌を引き締め、すっきりとした印象へ導く",
+        "シェーディング等のメーキャップ効果で立体感のある印象に見せる"
+      ]
+    },
+    {
+      "id": "yk-c36",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "歯が?(?:白くなる|漂白|黄ばみを根本除去)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "歯自体の漂白・白化はNGです（ブラッシングによる汚れ除去・本来の白さは可）。",
+      "safe_alternatives": [
+        "ブラッシングにより歯垢・着色汚れを落とし、歯本来の自然な白さへ",
+        "口中を浄化し、ツヤのある清潔な歯を保つ"
+      ]
+    },
+    {
+      "id": "yk-c37",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "虫歯(?:が治る|を治療|を修復)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "虫歯の治療・修復は歯科医療・医薬品の領域です（ブラッシングによる予防のみ可）。",
+      "safe_alternatives": [
+        "ブラッシングにより歯垢を除去し、ムシ歯を防ぐ",
+        "口内を清潔に保ち、すこやかな歯と歯ぐきを守る"
+      ]
+    },
+    {
+      "id": "yk-c38",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "歯周病(?:が治る|を治療|を改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "歯周病の治療・改善は一般化粧品では標榜できません。",
+      "safe_alternatives": [
+        "ブラッシングで口内を清潔に保ち、歯ぐきをすこやかに保つ",
+        "毎日の丁寧なオーラルケアで口臭・汚れを防ぐ"
+      ]
+    },
+    {
+      "id": "yk-c39",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "わきが(?:が治る|を治療|を完治|解消)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "わきがの治療・完治はNGです（医薬部外品の防臭・制汗範囲に限定）。",
+      "safe_alternatives": [
+        "肌を清潔に保ち、汗によるニオイをマスキングする",
+        "爽やかな香りで気になる体臭をカバーする"
+      ]
+    },
+    {
+      "id": "yk-c40",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "殺菌(?:作用|効果|力)|除菌(?:できる|効果)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "一般化粧品での「殺菌・除菌」標榜はNGです（薬用石けん等の承認範囲を除く）。",
+      "safe_alternatives": [
+        "汚れや余分な皮脂を洗い流し、肌を清潔に保つ",
+        "手肌をすこやかに整えるマイルド洗浄処方"
+      ]
+    },
+    {
+      "id": "yk-c41",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "抗炎症|抗酸化(?:作用|力|効果)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「抗炎症・抗酸化作用」は身体への薬理作用の暗示にあたりNGです（製品の酸化防止剤表記は除く）。",
+      "safe_alternatives": [
+        "肌荒れを防ぎ、すこやかな状態を保つ",
+        "乾燥によるダメージから肌をうるおいで守る"
+      ]
+    },
+    {
+      "id": "yk-c42",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "血行(?:促進|を良くする|改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "化粧品単体での血行促進は標榜できません（マッサージ併用時の物理的説明を除く）。",
+      "safe_alternatives": [
+        "マッサージしながらなじませることで、すこやかな肌へ整える",
+        "温感のあるテクスチャーで心地よいケアタイムを演出する"
+      ]
+    },
+    {
+      "id": "yk-c43",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "デトックス(?:効果|作用)|毒素(?:排出|を出す)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「デトックス・毒素排出」は身体機能変化の標榜となりNGです。",
+      "safe_alternatives": [
+        "余分な皮脂や古い角質を洗い流し、すっきり清潔な肌へ",
+        "心地よい香りとケアでリフレッシュ感のある使い心地"
+      ]
+    },
+    {
+      "id": "yk-c44",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "新陳代謝(?:を高める|を促進|アップ)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "新陳代謝の促進は生理機能の増強にあたり化粧品の範囲外です。",
+      "safe_alternatives": [
+        "うるおいを与え、キメの整ったすこやかな肌を保つ",
+        "古い角質をやさしく落とし、なめらかな素肌へ整える"
+      ]
+    },
+    {
+      "id": "yk-c45",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "ホルモンバランス(?:を整える|改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "ホルモンバランスへの作用は医薬品的効能でありNGです。",
+      "safe_alternatives": [
+        "ゆらぎやすい時期の肌をうるおいでやさしく包む",
+        "リラックス感のある香りで心地よいスキンケアをサポート"
+      ]
+    },
+    {
+      "id": "yk-c46",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "幹細胞(?:が肌を再生|で若返り|活性化)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "幹細胞培養液等の配合であっても「肌再生・活性化」の効能標榜はNGです。",
+      "safe_alternatives": [
+        "整肌成分（ヒト幹細胞順化培養液）を配合し、肌にハリとツヤを与える",
+        "乾燥しがちな年齢肌にうるおいを補い、キメを整える"
+      ]
+    },
+    {
+      "id": "yk-c47",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "レチノール(?:でシワを消す|が皮膚を再生)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "成分名を挙げても、化粧品の56効能を超える改善・再生表現はNGです。",
+      "safe_alternatives": [
+        "整肌成分レチノール配合で、ハリのあるなめらかな肌へ導く",
+        "乾燥による小ジワを目立たなくする保湿ケア（※評価試験済み時）"
+      ]
+    },
+    {
+      "id": "yk-c48",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "塗るだけで(?:痩せる|脂肪燃焼|サイズダウン|引き締まる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "塗布による痩身・脂肪燃焼は化粧品では一切標榜できません。",
+      "safe_alternatives": [
+        "マッサージ用ジェルとして肌になじませ、ハリとツヤを与える",
+        "乾燥しやすいボディの肌をなめらかに整える"
+      ]
+    },
+    {
+      "id": "yk-c49",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "セルライト(?:解消|除去|消える|撃退)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "セルライトの除去・解消は化粧品の効能範囲外です。",
+      "safe_alternatives": [
+        "肌をなめらかに整え、ハリのあるボディ印象へ導く",
+        "保湿成分が乾燥を防ぎ、すべすべの肌触りを保つ"
+      ]
+    },
+    {
+      "id": "yk-c50",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "日焼け(?:を完全に防ぐ|絶対焼けない|シミにならない)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「完全に防ぐ・絶対焼けない」は最大級・保証表現として薬機法・適正広告基準NGです。",
+      "safe_alternatives": [
+        "国内最高基準値のSPF50+・PA++++で強い紫外線から肌を守る",
+        "こまめな塗り直しにより日やけによるシミ・そばかすを防ぐ"
+      ]
+    },
+    {
+      "id": "yk-c51",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "副作用(?:なし|ゼロ|一切ない)|100％安全|完全に安全",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "安全性の保証表現（副作用なし・完全安全）は医薬品等適正広告基準で厳禁です。",
+      "safe_alternatives": [
+        "パッチテスト済み（※すべての方に皮膚刺激が起こらないわけではありません）",
+        "アルコール・パラベン不使用の低刺激設計を目指した処方"
+      ]
+    },
+    {
+      "id": "yk-c52",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:医師|皮膚科医|専門家)が?(?:絶賛|推薦|お墨付き|認めた効果)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "医薬関係者（医師・薬剤師等）の推薦・保証表現は適正広告基準第4-10で禁止されています。",
+      "safe_alternatives": [
+        "開発時のこだわりや成分設計の背景を客観的に紹介する",
+        "利用者アンケートの使用感コメント（※個人の感想）を根拠付きで示す"
+      ]
+    },
+    {
+      "id": "yk-c53",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "medium",
+      "pattern_source": "医薬部外品(?:と同等|並みの効果)|薬レベル",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "一般化粧品を医薬部外品や医薬品と同等に見せる表現は誤認を招きます。",
+      "safe_alternatives": [
+        "こだわりの保湿・整肌成分をバランスよく配合した化粧品",
+        "毎日のケアで肌のうるおいとキメを整える設計"
+      ]
+    },
+    {
+      "id": "yk-c54",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "治る|治す|治癒|完治|治療効果",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「治る・治療」は医薬品・医療行為のみに許される表現です。",
+      "safe_alternatives": [
+        "肌をすこやかに保ち、乾燥による肌荒れを防ぐ",
+        "毎日のケアでなめらかな肌状態へ整える"
+      ]
+    },
+    {
+      "id": "yk-c55",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "肌トラブル(?:を根本改善|が治る|を完全に防ぐ)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "「根本改善・完全防止」は効能の誇張にあたりNGです。",
+      "safe_alternatives": [
+        "乾燥による肌荒れを防ぎ、すこやかな状態を保つ",
+        "うるおいバリアを守り、キメの整った肌へ導く"
+      ]
+    },
+    {
+      "id": "yk-c56",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "傷跡(?:が消える|を治す|薄くなる)|火傷(?:が治る|に効く)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "創傷・火傷の治癒は医療・医薬品の領域であり化粧品では厳禁です。",
+      "safe_alternatives": [
+        "すこやかな肌を保護し、乾燥によるカサつきを防ぐ",
+        "しっとりとした使用感で肌をやさしく包み込む"
+      ]
+    },
+    {
+      "id": "yk-c57",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "かゆみ(?:を止める|が治る|を抑える)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "かゆみの鎮静・治療は医薬品の効能であり一般化粧品ではNGです。",
+      "safe_alternatives": [
+        "乾燥によるカサつきを防ぎ、肌をうるおいで保護する",
+        "低刺激設計で乾燥が気になる肌をやさしく保湿する"
+      ]
+    },
+    {
+      "id": "yk-c58",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "湿疹|皮膚炎|じんましん|水虫",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "具体的な皮膚疾患名の記載は医薬品的効能の標榜となりNGです。",
+      "safe_alternatives": [
+        "乾燥しやすい肌を清潔に保ち、うるおいを与える",
+        "毎日の保湿ケアで肌をすこやかに保つ"
+      ]
+    },
+    {
+      "id": "yk-c59",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "medium",
+      "pattern_source": "即効(?:性|で実感)|塗った瞬間(?:に変わる|に消える)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "即効性の強調やビフォーアフターの誇張は適正広告基準で厳しく制限されます。",
+      "safe_alternatives": [
+        "みずみずしいテクスチャーが角質層へすっとなじむ使い心地",
+        "つけた直後からしっとりしたうるおい感を楽しめる"
+      ]
+    },
+    {
+      "id": "yk-c60",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics"
+      ],
+      "severity": "high",
+      "pattern_source": "ピーリング(?:で肌を再生|で皮膚を剥がす)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・化粧品の効能の範囲（56効能）",
+      "reason_ja": "皮膚の剥離や再生をうたう表現は医療行為との混同を招きNGです。",
+      "safe_alternatives": [
+        "洗顔により古い角質や汚れをやさしく落とす",
+        "ごわつきがちな肌表面をなめらかに整える"
+      ]
+    },
+    {
+      "id": "yk-s01",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:飲むだけ|食べるだけ)で(?:痩せる|ダイエット|減量|マイナス[0-9０-９]+kg)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "健康食品で「飲むだけで痩せる」等の痩身効果標榜は薬機法・景表法の双方で重大違反です。",
+      "safe_alternatives": [
+        "バランスの良い食事と適度な運動を組み合わせた健康管理をサポート",
+        "カロリーや糖質が気になる方の毎日の食生活にプラスできる設計"
+      ]
+    },
+    {
+      "id": "yk-s02",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "脂肪(?:燃焼|を溶かす|を分解|を落とす|が減る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般健康食品での脂肪燃焼・分解の標榜はNGです（機能性表示食品の届出表現を除く）。",
+      "safe_alternatives": [
+        "活動的な毎日を過ごす方の栄養補給をサポート",
+        "食事バランスを意識する方の日々の健康習慣に"
+      ]
+    },
+    {
+      "id": "yk-s03",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "内臓脂肪(?:を減らす|が落ちる|解消)|皮下脂肪(?:を減らす|除去)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "届出のない一般食品で内臓脂肪・皮下脂肪の減少をうたうことはできません。",
+      "safe_alternatives": [
+        "食生活の偏りが気になる方の毎日の栄養補助として",
+        "運動習慣とあわせて取り入れたい健康サポート食品"
+      ]
+    },
+    {
+      "id": "yk-s04",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "免疫力(?:アップ|向上|を高める|強化|が上がる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "「免疫力アップ」は身体機能の増強にあたり、一般健康食品では原則NGです。",
+      "safe_alternatives": [
+        "季節の変わり目も元気に過ごしたい方の栄養補給に",
+        "日々の健康維持を意識する方の食生活をサポート"
+      ]
+    },
+    {
+      "id": "yk-s05",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "がん(?:予防|に効く|を抑える|治療)|抗がん",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "重篤疾患（がん等）の予防・治療標榜は重大な薬機法違反です。",
+      "safe_alternatives": [
+        "毎日の食事で不足しがちな栄養素をバランスよく補う",
+        "すこやかな生活習慣を意識する方の栄養補助食品"
+      ]
+    },
+    {
+      "id": "yk-s06",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "糖尿病(?:改善|予防|に効く|治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "特定疾患（糖尿病）の予防・改善は医薬品のみの効能です。",
+      "safe_alternatives": [
+        "糖質バランスを意識した食生活のサポートに",
+        "毎日の食事管理とあわせて続けやすい栄養設計"
+      ]
+    },
+    {
+      "id": "yk-s07",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "高血圧(?:改善|予防|を下げる|に効く)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "特定疾患（高血圧）の改善・予防標榜はNGです。",
+      "safe_alternatives": [
+        "塩分や生活習慣が気になる方の毎日の健康維持に",
+        "すっきり健やかな毎日を目指す方の栄養補給"
+      ]
+    },
+    {
+      "id": "yk-s08",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "血圧(?:を下げる|が下がる|改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般食品で血圧低下をうたうことはできません（トクホ・機能性表示の届出範囲を除く）。",
+      "safe_alternatives": [
+        "塩分を控えめにした食事とあわせて続けたい健康習慣",
+        "年齢とともに気になる日々のコンディション管理に"
+      ]
+    },
+    {
+      "id": "yk-s09",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "血糖値(?:を下げる|が下がる|の上昇を抑える|改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般食品で血糖値への直接作用を標榜することはできません。",
+      "safe_alternatives": [
+        "甘いものや炭水化物をよく摂る方の栄養バランス補給に",
+        "食事の質を意識したい毎日の食卓サポートとして"
+      ]
+    },
+    {
+      "id": "yk-s10",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "コレステロール(?:を下げる|値改善|を減らす)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般食品でコレステロール低下をうたうことはNGです。",
+      "safe_alternatives": [
+        "脂っこい食事が多い方の栄養バランスを整える習慣に",
+        "健やかな食生活を支える植物由来成分を配合"
+      ]
+    },
+    {
+      "id": "yk-s11",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "中性脂肪(?:を下げる|を減らす|が落ちる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "届出のない健康食品で中性脂肪の減少を標榜することはできません。",
+      "safe_alternatives": [
+        "外食や偏食が気になる方の毎日の栄養サポートに",
+        "軽やかな毎日を目指す食習慣のお供に"
+      ]
+    },
+    {
+      "id": "yk-s12",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "花粉症(?:が治る|改善|対策|予防|軽減)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "疾患・症状名（花粉症）の予防・軽減は健康食品ではNGです。",
+      "safe_alternatives": [
+        "春先のムズムズが気になる季節のコンディション維持に",
+        "季節の変わり目を快適に過ごしたい方の栄養補給"
+      ]
+    },
+    {
+      "id": "yk-s13",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "アレルギー(?:改善|予防|が治る|抑制)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "アレルギー症状の改善・抑制は医薬品的効能にあたります。",
+      "safe_alternatives": [
+        "デリケートな季節の毎日の健康管理をサポート",
+        "バランスの良い食生活を心がける方の栄養補助"
+      ]
+    },
+    {
+      "id": "yk-s14",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "便秘(?:解消|改善|が治る|に効く)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "便秘解消・改善は医薬品的表現にあたり一般食品ではNGです。",
+      "safe_alternatives": [
+        "食物繊維を補い、すっきりした毎日をサポート",
+        "毎朝のリズムを整えたい方の食生活にプラス"
+      ]
+    },
+    {
+      "id": "yk-s15",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "腸内環境(?:を改善|を整える|正常化)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般食品で「腸内環境を改善」と明記すると機能性表示との境界を越えやすく高リスクです。",
+      "safe_alternatives": [
+        "乳酸菌・食物繊維を手軽に補える毎日のインナーケア",
+        "すっきり軽やかな朝を目指す食習慣のサポート"
+      ]
+    },
+    {
+      "id": "yk-s16",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "不眠(?:解消|改善|が治る)|ぐっすり眠れる|安眠効果",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "不眠改善・睡眠導入効果は一般健康食品では標榜できません。",
+      "safe_alternatives": [
+        "おやすみ前のリラックスタイムに寄り添うハーブ配合",
+        "翌朝をすっきりと迎えたい方の夜習慣サポート"
+      ]
+    },
+    {
+      "id": "yk-s17",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "疲労回復|疲れが?(?:取れる|吹き飛ぶ|抜ける)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "「疲労回復」は医薬品・指定医薬部外品の効能であり一般食品ではNGです。",
+      "safe_alternatives": [
+        "忙しい毎日を前向きに乗り切りたい方の栄養補給に",
+        "エネルギー消費の多い日にビタミン・アミノ酸を手軽にチャージ"
+      ]
+    },
+    {
+      "id": "yk-s18",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "二日酔い(?:防止|予防|解消|に効く)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "二日酔いの予防・解消は症状への効能標榜となりNGです。",
+      "safe_alternatives": [
+        "お酒の席が多い方の翌日コンディションサポートに",
+        "会食や飲み会が続く季節の栄養補助習慣として"
+      ]
+    },
+    {
+      "id": "yk-s19",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "肝機能(?:改善|向上|を高める|回復)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "特定臓器（肝臓等）の機能改善・回復は薬機法違反です。",
+      "safe_alternatives": [
+        "付き合いの多い毎日を支えるしじみ・ウコン由来成分を配合",
+        "元気な明日を意識する方の食生活サポート"
+      ]
+    },
+    {
+      "id": "yk-s20",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "記憶力(?:アップ|向上|改善|回復)|認知症(?:予防|改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "記憶力向上・認知症予防は一般食品では厳禁です。",
+      "safe_alternatives": [
+        "いつまでもシャキッと過ごしたい方のDHA・EPA補給に",
+        "学びや仕事に集中したい毎日の栄養サポート"
+      ]
+    },
+    {
+      "id": "yk-s21",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "視力(?:回復|アップ|改善)|老眼(?:改善|予防)|白内障",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "視力回復・眼疾患の予防改善は医薬品的効能にあたりNGです。",
+      "safe_alternatives": [
+        "スマホやPCを見る時間が長い方のルテイン補給に",
+        "クリアな毎日を意識したい方の栄養補助食品"
+      ]
+    },
+    {
+      "id": "yk-s22",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "関節痛(?:改善|解消|緩和|に効く)|膝の痛み(?:が消える|が治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "関節痛・痛みの緩和は一般健康食品では標榜できません。",
+      "safe_alternatives": [
+        "いつまでも軽やかに歩きたい方のグルコサミン補給に",
+        "アクティブなシニア世代の毎日を支える栄養設計"
+      ]
+    },
+    {
+      "id": "yk-s23",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "腰痛(?:改善|解消|が治る)|肩こり(?:解消|改善|が治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "腰痛・肩こりの改善解消は医薬品・管理医療機器の領域です。",
+      "safe_alternatives": [
+        "デスクワークが多い毎日のコンディション維持に",
+        "めぐりを意識した健やかな生活習慣のサポート"
+      ]
+    },
+    {
+      "id": "yk-s24",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "冷え性(?:改善|解消|が治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "冷え性の改善・解消は症状治療にあたりNGです。",
+      "safe_alternatives": [
+        "温活を意識する方のポカポカ習慣にしょうが成分をプラス",
+        "寒い季節も心地よく過ごしたい方の栄養補給"
+      ]
+    },
+    {
+      "id": "yk-s25",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "むくみ(?:解消|改善|が取れる|すっきり)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "「むくみ解消」は身体症状の改善標榜にあたりNGです。",
+      "safe_alternatives": [
+        "塩分の多い食事が気になる方のカリウム補給に",
+        "夕方のすっきり感を目指したい毎日のインナーケア"
+      ]
+    },
+    {
+      "id": "yk-s26",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "貧血(?:改善|予防|が治る)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "貧血の予防・改善は疾病名標榜のため一般食品ではNGです（栄養機能食品の鉄表記は規定文言のみ可）。",
+      "safe_alternatives": [
+        "食事で不足しがちな鉄分・葉酸を手軽に補給",
+        "女性にうれしい鉄分をおいしく続けられる栄養補助食品"
+      ]
+    },
+    {
+      "id": "yk-s27",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "更年期(?:障害)?(?:改善|緩和|解消|対策)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "更年期障害の緩和・改善は医薬品的表現にあたりNGです。",
+      "safe_alternatives": [
+        "40代・50代のゆらぎ世代の毎日を支える栄養補給に",
+        "年齢を重ねてもイキイキ過ごしたい方の大豆イソフラボン習慣"
+      ]
+    },
+    {
+      "id": "yk-s28",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "生理痛(?:緩和|改善|が軽くなる)|PMS(?:改善|解消)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "生理痛・PMSの緩和改善は一般食品では標榜できません。",
+      "safe_alternatives": [
+        "毎月のリズムが気になる女性のコンディション補給に",
+        "デリケートな時期の食生活をやさしくサポート"
+      ]
+    },
+    {
+      "id": "yk-s29",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "うつ(?:病)?(?:改善|予防|解消)|ストレス(?:解消|軽減|ホルモン低下)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "精神疾患・ストレスホルモン低下等の身体作用標榜はNGです。",
+      "safe_alternatives": [
+        "忙しい毎日の中でほっと一息つきたい時の習慣に",
+        "健やかなリズムを意識する方の栄養バランス補助"
+      ]
+    },
+    {
+      "id": "yk-s30",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "精力(?:増強|アップ|回復)|勃起(?:力改善|不全)|ED(?:改善|解消)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "精力増強・ED改善は薬機法第68条で重点監視される典型違反です。",
+      "safe_alternatives": [
+        "年齢に負けずアクティブに過ごしたい男性の栄養補給（亜鉛・マカ配合）",
+        "毎日の活力ある生活習慣をサポートする栄養補助食品"
+      ]
+    },
+    {
+      "id": "yk-s31",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "身長が?(?:伸びる|高くなる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "食品による身長伸長の標榜は身体構造の変化にあたりNGです。",
+      "safe_alternatives": [
+        "成長期のお子さまの食事で不足しがちなカルシウム・たんぱく質を補給",
+        "元気に育つ毎日の栄養バランスをサポート"
+      ]
+    },
+    {
+      "id": "yk-s32",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "アンチエイジング|若返り|老化防止|不老長寿",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "「若返り・老化防止」は健康食品で一切標榜できません。",
+      "safe_alternatives": [
+        "年齢を重ねても健やかに過ごしたい方の毎日の栄養ケア",
+        "いつまでもアクティブな毎日を支える健康習慣"
+      ]
+    },
+    {
+      "id": "yk-s33",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "デトックス|宿便(?:が出る|解消)|毒素(?:を排出|クレンズ)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "宿便排出・毒素排出は医薬品的効能にあたりNGです。",
+      "safe_alternatives": [
+        "野菜不足が気になる方の食物繊維・酵素補給に",
+        "すっきり軽やかな食生活を意識したい方へ"
+      ]
+    },
+    {
+      "id": "yk-s34",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "代謝(?:アップ|が上がる|促進|改善)|基礎代謝を高める",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "代謝機能の増強は身体機能の増強表現としてNGです。",
+      "safe_alternatives": [
+        "運動とあわせて取り組みたい毎日の栄養チャージ",
+        "エネルギッシュな毎日を目指す方のビタミン補給"
+      ]
+    },
+    {
+      "id": "yk-s35",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "血液(?:サラサラ|浄化|循環改善)|血流(?:改善|促進)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "血液の性状変化や血流改善は医薬品的効能にあたりNGです。",
+      "safe_alternatives": [
+        "青魚由来のオメガ3（EPA・DHA）を手軽に摂取",
+        "食生活の偏りが気になる方の健やかな毎日をサポート"
+      ]
+    },
+    {
+      "id": "yk-s36",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "美肌(?:になる|効果|改善)|肌が?(?:きれいになる|潤う|白くなる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "食品摂取による肌状態の変化・美肌効果は薬機法違反となりやすい表現です。",
+      "safe_alternatives": [
+        "美容を意識する方の内側からの栄養補給（コラーゲン・ビタミンC配合）",
+        "毎日のキレイ習慣を食生活からサポート"
+      ]
+    },
+    {
+      "id": "yk-s37",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "発毛|育毛(?:効果|サプリ)|薄毛(?:改善|対策|予防)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "食品での発毛・育毛・薄毛対策は薬機法違反です。",
+      "safe_alternatives": [
+        "亜鉛・ビオチンなど健やかな毎日を支える栄養素を補給",
+        "年齢とともに気になる方の毎日のコンディションケア"
+      ]
+    },
+    {
+      "id": "yk-s38",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "バストアップ(?:サプリ|効果)|胸が大きく",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "サプリによる豊胸・バストアップ標榜は重大な違反表現です。",
+      "safe_alternatives": [
+        "女性らしい健康美を意識する方の毎日の栄養補助に",
+        "大豆イソフラボンやビタミンをバランスよく配合"
+      ]
+    },
+    {
+      "id": "yk-s39",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "風邪(?:予防|に効く|が治る)|インフルエンザ(?:予防|対策)|ウイルス(?:撃退|予防)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "感染症の予防・治療は医薬品のみに認められる表現です。",
+      "safe_alternatives": [
+        "冬の乾燥シーズンも元気に過ごしたい方のビタミン補給",
+        "手洗い・うがい等の生活習慣とあわせた毎日の栄養管理"
+      ]
+    },
+    {
+      "id": "yk-s40",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "胃もたれ(?:解消|改善)|胃腸(?:を治す|改善)|消化促進",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "胃腸症状の改善・消化促進は医薬品的効能にあたります。",
+      "safe_alternatives": [
+        "食事のバランスが気になるときにやさしい植物由来成分を配合",
+        "健やかな食習慣をサポートする毎日の栄養補助"
+      ]
+    },
+    {
+      "id": "yk-s41",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "糖尿病|高脂血症|動脈硬化|骨粗鬆症|痛風|腎臓病|心臓病",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "具体的な疾病名を列挙・言及すること自体が医薬品的効能暗示にあたります。",
+      "safe_alternatives": [
+        "生活習慣を見直したい方の栄養バランス補助食品",
+        "毎日の食生活で不足しがちな栄養素を手軽に補う"
+      ]
+    },
+    {
+      "id": "yk-s42",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "食前(?:に飲む|に摂取)|食後[0-9０-９]+分|1日[0-9０-９]+回必ず服用",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "「食前・食後」「服用」など医薬品的用法用量の指定は46通知違反となります。",
+      "safe_alternatives": [
+        "1日2粒を目安に、水またはぬるま湯でお召し上がりください",
+        "食品ですので、毎日の習慣にしやすいお好きなタイミングでお召し上がりいただけます"
+      ]
+    },
+    {
+      "id": "yk-s43",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "服用(?:してください|する)|処方|投薬",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "食品に対して「服用・処方」などの医薬品用語は使用できません。",
+      "safe_alternatives": [
+        "お召し上がりください／お飲みください",
+        "毎日の食生活に取り入れてお楽しみください"
+      ]
+    },
+    {
+      "id": "yk-s44",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "飲む(?:薬|点滴|美容液|日焼け止め)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "「飲む薬・飲む日焼け止め」等は医薬品・効能誤認の典型NG表現です。",
+      "safe_alternatives": [
+        "太陽の下で過ごす日が多い方の栄養補給サプリメント",
+        "美容を意識する方の毎日のインナーケア習慣"
+      ]
+    },
+    {
+      "id": "yk-s45",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "糖質(?:をカット|の吸収を抑える|をなかったことに)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般食品で糖質吸収抑制・カットをうたうことはできません。",
+      "safe_alternatives": [
+        "食事バランスを気遣う方の毎食のお供に",
+        "甘いものや炭水化物が好きな方の健康習慣サポート"
+      ]
+    },
+    {
+      "id": "yk-s46",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "脂質(?:をカット|の吸収をブロック|を排出)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "届出のない食品で脂質吸収ブロックをうたうことは薬機法・景表法違反です。",
+      "safe_alternatives": [
+        "こってりした料理が多い日の食生活バランス補助に",
+        "食物繊維を手軽にプラスできる毎日の一杯"
+      ]
+    },
+    {
+      "id": "yk-s47",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "筋肉(?:が増える|増強|がつく|肥大)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "プロテイン等でも食品単体での「筋肉増強」は身体機能増強にあたりNGです。",
+      "safe_alternatives": [
+        "トレーニング後のたんぱく質補給に最適なたんぱく含有設計",
+        "運動習慣のある方の毎日の栄養バランスをサポート"
+      ]
+    },
+    {
+      "id": "yk-s48",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "口臭(?:が消える|改善|予防|治療)|体臭(?:が消える|解消)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "食品による口臭・体臭の生理的消去・改善はNGです（香味によるマスキング除く）。",
+      "safe_alternatives": [
+        "ミントの爽やかな香りで食後のエチケットケアに",
+        "人と会う前のリフレッシュ習慣として手軽に食べられる"
+      ]
+    },
+    {
+      "id": "yk-s49",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "治る|治す|治療|予防する|改善する|解消する",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "健康食品において「治る・予防・改善・解消」の直接断定は原則NGです。",
+      "safe_alternatives": [
+        "毎日の健康維持・栄養補給をサポートする",
+        "バランスのよい食生活の補助として役立てる"
+      ]
+    },
+    {
+      "id": "yk-s50",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "副作用(?:がない|ゼロ|なし)|安全性が?保証",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "「副作用なし」「安全保証」は医薬品との対比・保証表現としてNGです。",
+      "safe_alternatives": [
+        "国内GMP認定工場で品質管理のもと製造された健康食品",
+        "原材料をご確認のうえ、食物アレルギーのある方はお控えください"
+      ]
+    },
+    {
+      "id": "yk-s51",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "薬(?:がいらなくなる|の代わりに|より効く|を卒業)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "医薬品との比較や代替をうたう表現は極めて悪質な薬機法違反です。",
+      "safe_alternatives": [
+        "日々の食生活を見直すきっかけとして取り入れたい栄養補助食品",
+        "通院中・服薬中の方は医師・薬剤師にご相談のうえお召し上がりください"
+      ]
+    },
+    {
+      "id": "yk-s52",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:医師|栄養士|薬剤師)が?(?:絶賛|推薦|推奨する効果)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "医療・栄養専門職による効能保証・推薦表現は適正広告基準で厳しく制限されます。",
+      "safe_alternatives": [
+        "配合成分の特長や栄養成分表示を客観的に明記する",
+        "品質管理基準や製造工程のこだわりを紹介する"
+      ]
+    },
+    {
+      "id": "yk-s53",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "medium",
+      "pattern_source": "効く|効き目|効能|薬効",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "健康食品に対して「効く・効能・薬効」を使うと医薬品と誤認される恐れがあります。",
+      "safe_alternatives": [
+        "毎日の栄養補給・コンディション維持に役立つ",
+        "不足しがちな栄養素を手軽に補える"
+      ]
+    },
+    {
+      "id": "yk-s54",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "骨(?:を強くする|密度アップ|密度を高める)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般食品で骨密度上昇をうたうことはできません（栄養機能食品カルシウムの定型文言を除く）。",
+      "safe_alternatives": [
+        "カルシウムは、骨や歯の形成に必要な栄養素です（※栄養機能食品規定文言）",
+        "毎日の食事で不足しがちなカルシウムを手軽に補給"
+      ]
+    },
+    {
+      "id": "yk-s55",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "自律神経(?:を整える|改善|回復)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "自律神経の調整・改善は身体機能への作用にあたりNGです。",
+      "safe_alternatives": [
+        "忙しい日々のリラックス習慣をサポートする栄養設計",
+        "規則正しい生活リズムを意識する方の毎日に"
+      ]
+    },
+    {
+      "id": "yk-s56",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "アンチエイジング|若々しい細胞|寿命が延びる",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "細胞若返り・延命表現は健康食品で全面NGです。",
+      "safe_alternatives": [
+        "年齢を重ねても活動的に過ごしたい方の栄養サポート",
+        "健やかなシニアライフを意識した食生活の補助"
+      ]
+    },
+    {
+      "id": "yk-s57",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "ホルモン(?:を増やす|活性化|分泌促進)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "ホルモン分泌への直接作用は医薬品領域です。",
+      "safe_alternatives": [
+        "年代に応じた栄養バランスを手軽に補う",
+        "毎日のイキイキとしたコンディションづくりをサポート"
+      ]
+    },
+    {
+      "id": "yk-s58",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "血圧|血糖|尿酸値|中性脂肪|コレステロール",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "一般健康食品の文脈で検査数値を扱う場合、届出済み機能性表示食品でないと違反リスクが極めて高いです。",
+      "safe_alternatives": [
+        "食生活のバランスが気になる方の毎日の健康習慣に",
+        "※機能性表示食品の場合は届出表示の全文を一字一句正確に記載する"
+      ]
+    },
+    {
+      "id": "yk-s59",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "high",
+      "pattern_source": "解毒|体質改善|自然治癒力(?:を高める|アップ)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "解毒・体質改善・自然治癒力の増強は典型的な46通知NG表現です。",
+      "safe_alternatives": [
+        "毎日の食事バランスを整え、すこやかなコンディションを保つ",
+        "植物由来の栄養素を手軽に取り入れられる習慣"
+      ]
+    },
+    {
+      "id": "yk-s60",
+      "category": "yakkiho",
+      "industries": [
+        "supplement"
+      ],
+      "severity": "medium",
+      "pattern_source": "(?:[0-9０-９]+週間|[0-9０-９]+日)で実感|(?:確実|絶対)に変わる",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第68条・無承認無許可医薬品の指導取締り（46通知）",
+      "reason_ja": "短期間での変化保証や確実性の断定は薬機法・景表法双方でNGです。",
+      "safe_alternatives": [
+        "まずは1〜3ヶ月を目安に毎日の健康習慣として続けてみてください",
+        "飲みやすい小粒設計で無理なく継続できます"
+      ]
+    },
+    {
+      "id": "yk-d01",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "永久脱毛|毛根(?:を破壊|が再生しない)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "永久脱毛・毛根破壊は医療レーザー（医療行為）のみに認められ、家庭用美容器・エステでは厳禁です。",
+      "safe_alternatives": [
+        "ムダ毛の目立ちにくいなめらかな肌へ整える家庭用光美容器",
+        "継続的なお手入れで自己処理の手間を軽減するムダ毛ケア"
+      ]
+    },
+    {
+      "id": "yk-d02",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "脂肪(?:を溶かす|溶解|破壊|燃焼する美顔器)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "家庭用美容器具・エステでの脂肪溶解・破壊は医療機器の効能標榜となり違法です。",
+      "safe_alternatives": [
+        "心地よいEMS刺激で気になる部位のボディケアをサポート",
+        "温感ケアとトリートメントで引き締まった印象へ導く"
+      ]
+    },
+    {
+      "id": "yk-d03",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "医療(?:レベル|級|並み)の(?:効果|出力|治療)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "雑品・家庭用美容器を医療機器と同等に見せる表現は薬機法第68条違反です。",
+      "safe_alternatives": [
+        "自宅にいながらサロン発想の本格ケアを体感できる設計",
+        "出力レベルを複数段階で調整できる家庭用美容機器"
+      ]
+    },
+    {
+      "id": "yk-d04",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "たるみ(?:を根本解消|を引き上げる|改善|治療)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "身体構造の変化（たるみ解消・治療）は雑品美顔器では標榜できません。",
+      "safe_alternatives": [
+        "上向きに引き上げるように動かすタッピングケアでハリのある肌印象へ",
+        "表情筋ケアを意識した心地よいリズム刺激"
+      ]
+    },
+    {
+      "id": "yk-d05",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "リフトアップ(?:効果|で小顔|を実現)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "「リフトアップ」単体は物理的引き上げ（医療行為誤認）リスクが高く、「引き上げるように動かす」等の表現が必要です。",
+      "safe_alternatives": [
+        "下から上へ引き上げるように動かして行うハリケア",
+        "すっきりとしたフェイスラインの印象を目指すデイリーケア"
+      ]
+    },
+    {
+      "id": "yk-d06",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "小顔(?:矯正|になる|効果)|骨格(?:矯正|が変わる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "「小顔矯正・骨格が変わる」は根拠のない身体構造変化として景表法・薬機法違反です。",
+      "safe_alternatives": [
+        "フェイスラインをすっきり見せる心地よいリフレッシュケア",
+        "巡りを意識したリラックス感のあるエステ手技"
+      ]
+    },
+    {
+      "id": "yk-d07",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "セルライト(?:除去|分解|消滅|解消)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "美容器具・エステでのセルライト除去・分解はNGです。",
+      "safe_alternatives": [
+        "気になる太ももやお腹周りを心地よくもみほぐすボディケア",
+        "なめらかでハリのあるボディライン印象へ整える"
+      ]
+    },
+    {
+      "id": "yk-d08",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "肩こり(?:が治る|解消|治療)|腰痛(?:が治る|治療)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "認証を受けていない雑品機器で肩こり・腰痛の改善治療をうたうことはできません。",
+      "safe_alternatives": [
+        "1日の終わりに首・肩周りを心地よくリフレッシュする振動ケア",
+        "※管理医療機器の認証取得品であれば承認された使用目的を正確に記載する"
+      ]
+    },
+    {
+      "id": "yk-d09",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "血行(?:促進|改善)|リンパ(?:を流す|デトックス)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "雑品美容器やエステでの「血行改善・リンパデトックス」は医療機器・医業類似行為の誤認を招きます。",
+      "safe_alternatives": [
+        "じんわり温めるヒーター機能で心地よいリラックスタイムを演出",
+        "肌表面をやさしく滑らせるトリートメントケア"
+      ]
+    },
+    {
+      "id": "yk-d10",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "筋肉(?:が増強|がつく|肥大するEMS)|座るだけで痩せる",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "家庭用EMSでの痩身・筋肥大の断定は景表法措置命令事例が多数ある高リスク表現です。",
+      "safe_alternatives": [
+        "電気刺激により普段動かしにくい部位のトレーニングをサポート",
+        "運動と組み合わせることで効率的なボディメイク習慣に"
+      ]
+    },
+    {
+      "id": "yk-d11",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "シミ(?:をレーザーで消す|除去|消滅)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "シミ除去は医療機関のレーザー治療領域であり家庭用機器では厳禁です。",
+      "safe_alternatives": [
+        "化粧水の角質層までのなじみをサポートする導入モード搭載",
+        "毎日のスキンケア時間を格上げする光エステケア"
+      ]
+    },
+    {
+      "id": "yk-d12",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "シワ(?:を伸ばす|を消す|改善する美顔器)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "美顔器によるシワの消失・改善は標榜できません。",
+      "safe_alternatives": [
+        "温感ケアと保湿の併用でハリ感のある肌印象へ",
+        "目元・口元の乾燥ケアに寄り添う繊細ヘッド設計"
+      ]
+    },
+    {
+      "id": "yk-d13",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "ニキビ(?:を殺菌|が治る|治療するLED)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "LED・美顔器によるニキビ治療・殺菌標榜は医療機器誤認にあたります。",
+      "safe_alternatives": [
+        "クレンジングモードで毛穴汚れをやさしくオフし清潔な肌を保つ",
+        "すこやかな肌状態を保つためのデイリースキンケア"
+      ]
+    },
+    {
+      "id": "yk-d14",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "真皮(?:まで届く|へ導入|を活性化)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "イオン導入器等であっても美容成分の浸透範囲は「角質層まで」です。",
+      "safe_alternatives": [
+        "化粧水の美容成分を角質層のすみずみまで届けるサポート",
+        "手塗りよりもムラなくなじませやすい導入モード"
+      ]
+    },
+    {
+      "id": "yk-d15",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "コラーゲン(?:を増やす|生成を促す|再生)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "美容器具による生体内コラーゲン生成促進は標榜できません。",
+      "safe_alternatives": [
+        "ハリとツヤのあるすこやかな肌印象を目指すホームケア",
+        "うるおいケアと組み合わせて弾むような手触りへ"
+      ]
+    },
+    {
+      "id": "yk-d16",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "バストアップ(?:機器|エステ|効果)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "機器や施術によるバストアップ標榜は身体構造変化にあたりNGです。",
+      "safe_alternatives": [
+        "デコルテ周りのハリケアと姿勢意識をサポートするトリートメント",
+        "美しい姿勢とすっきりしたデコルテ印象を目指すケア"
+      ]
+    },
+    {
+      "id": "yk-d17",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "視力(?:回復|が良くなる|改善)アイマッサージャー",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "アイケア機器で視力回復をうたうことは薬機法違反です。",
+      "safe_alternatives": [
+        "PC作業後の目元を温感とやさしい振動でリラックスさせるケア",
+        "おやすみ前のリフレッシュタイムに使える目元ウォーマー"
+      ]
+    },
+    {
+      "id": "yk-d18",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "育毛(?:レーザー|効果)|発毛(?:ヘルメット|促進)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "未承認の雑品スカルプ機器での発毛・育毛標榜は薬機法第68条違反です。",
+      "safe_alternatives": [
+        "頭皮をやさしく刺激し、すこやかな頭皮環境づくりをサポート",
+        "シャンプー時の毛穴汚れケアを快適にする電動スカルプブラシ"
+      ]
+    },
+    {
+      "id": "yk-d19",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "自律神経(?:を整える|改善)|不眠(?:解消|治療)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "未承認機器での自律神経改善・不眠治療はNGです。",
+      "safe_alternatives": [
+        "心地よい温熱とリズムで就寝前のリラックス時間を演出",
+        "1日の疲れを癒やすホームリラクゼーション習慣に"
+      ]
+    },
+    {
+      "id": "yk-d20",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "姿勢矯正|骨盤矯正|猫背(?:が治る|矯正)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "「矯正・治る」は医療・構造変化表現にあたりNG（着用中の補整表現に留める必要あり）。",
+      "safe_alternatives": [
+        "着用中（装着中）に美しい姿勢をサポートする設計",
+        "背筋をスッと意識しやすいフィット構造（※着用時の物理的サポート）"
+      ]
+    },
+    {
+      "id": "yk-d21",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "殺菌(?:ランプ|美顔器)|滅菌|ウイルス除去",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "未承認機器での殺菌・滅菌標榜は医療機器誤認・景表法違反リスクが高いです。",
+      "safe_alternatives": [
+        "ヘッド部分は水洗い可能でいつでも衛生的に保てる設計",
+        "清潔に使い続けられる抗菌加工素材（※JIS基準等根拠明記）"
+      ]
+    },
+    {
+      "id": "yk-d22",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "痛みが?(?:消える|治る|緩和する)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "未承認機器による疼痛緩和・治癒は医療機器の効能です。",
+      "safe_alternatives": [
+        "心地よい圧迫・振動で日々のリフレッシュタイムをサポート",
+        "強さを5段階から選べる自分好みのリラックスケア"
+      ]
+    },
+    {
+      "id": "yk-d23",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "ハイフ|HIFU(?:と同等|家庭用)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "HIFUは医師免許を要する医療行為であり、家庭用機器やエステでの標榜は重大違反です。",
+      "safe_alternatives": [
+        "温感RFやEMSを組み合わせた自宅向けエイジングケア（※年齢に応じたケア）",
+        "肌にやさしく配慮した安全センサー搭載のホームエステ機器"
+      ]
+    },
+    {
+      "id": "yk-d24",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "診断(?:できる|します)|病気(?:を発見|を判定)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "未承認のアプリ・機器による疾病診断はプログラム医療機器規制違反となります。",
+      "safe_alternatives": [
+        "日々のコンディション傾向を記録・可視化するセルフチェック機能",
+        "体調管理の参考目安として日々の変化を振り返れる"
+      ]
+    },
+    {
+      "id": "yk-d25",
+      "category": "yakkiho",
+      "industries": [
+        "beauty_device"
+      ],
+      "severity": "high",
+      "pattern_source": "治る|治す|治療|完治|医療効果",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医療機器の誤認防止）",
+      "reason_ja": "家庭用美容器・エステで「治療・治る」は一切使用できません。",
+      "safe_alternatives": [
+        "日々のセルフケアで心地よくコンディションを整える",
+        "サロン帰りのようななめらかな仕上がりを自宅で楽しむ"
+      ]
+    },
+    {
+      "id": "yk-g01",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:がん|糖尿病|高血圧|アトピー|認知症|うつ病)(?:が治る|を治療|予防に効く)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "一般商品・記事LPであっても、無承認商品に疾病の治療・予防効能を結びつけると薬機法違反です。",
+      "safe_alternatives": [
+        "日々の生活習慣を見直すきっかけとして取り入れたいアイテム",
+        "快適な毎日を過ごすためのセルフケア習慣をサポート"
+      ]
+    },
+    {
+      "id": "yk-g02",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:着るだけ|履くだけ|貼るだけ|寝るだけ)で(?:痩せる|脂肪燃焼|サイズダウン)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "着圧レギンスや雑貨で「履くだけで痩せる」等は薬機法・景表法違反の典型です。",
+      "safe_alternatives": [
+        "着用時の引き締め効果によりすっきりしたシルエットに見せる（※物理的補整）",
+        "快適なフィット感でアクティブな日常動作をサポート"
+      ]
+    },
+    {
+      "id": "yk-g03",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "骨盤矯正|O脚矯正|外反母趾(?:が治る|矯正)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "一般雑貨・インソール等での「矯正・治る」は身体構造変化の標榜にあたりNGです。",
+      "safe_alternatives": [
+        "着用中に足裏アーチをやさしく支える立体サポート設計",
+        "歩行時の負担を軽減し、快適な履き心地を実現"
+      ]
+    },
+    {
+      "id": "yk-g04",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "安眠(?:効果で不眠解消)|いびき(?:が治る|を治療)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "寝具・雑貨での不眠治療・いびき治療の標榜は医療機器誤認にあたります。",
+      "safe_alternatives": [
+        "頭と首にやさしくフィットし、快適な寝姿勢をサポートする枕",
+        "心地よい肌触りでリラックスしたおやすみ時間を演出"
+      ]
+    },
+    {
+      "id": "yk-g05",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "電磁波(?:をカットして病気を防ぐ)|マイナスイオンで(?:血行改善|治療)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "雑貨に医学的効能や血行改善をうたうことは薬機法・景表法違反です。",
+      "safe_alternatives": [
+        "暮らしに馴染むデザインで快適な室内環境づくりをサポート",
+        "試験機関の測定データがある場合は、測定条件と範囲のみ客観的に記載"
+      ]
+    },
+    {
+      "id": "yk-g06",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "花粉(?:症が治る|を100％ブロック)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "マスク・空気清浄機等で疾病治癒や100%完全遮断の断定はNGです。",
+      "safe_alternatives": [
+        "花粉・ホコリが気になる季節の外出時に使いやすいフィルター設計",
+        "※フィルタ捕集効率試験の条件を明記のうえ客観数値のみ記載"
+      ]
+    },
+    {
+      "id": "yk-g07",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "疲労回復(?:パジャマ|ウェア)(?!.*一般医療機器)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "リカバリーウェアで「疲労回復・血行促進」をうたうには一般医療機器の届出が必須です。",
+      "safe_alternatives": [
+        "なめらかな肌触りと締め付けの少ない設計で快適なリラックスタイムに",
+        "※一般医療機器届出済みの場合は届出番号と届出範囲のみ明記"
+      ]
+    },
+    {
+      "id": "yk-g08",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "シミが?(?:消える|なくなる)|シワが?(?:消える|改善)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "記事LP・アフィリエイト記事であっても化粧品・食品の薬機法規制対象（アフィリエイターも責任主体）です。",
+      "safe_alternatives": [
+        "乾燥による小ジワを目立たなくする保湿ケア（※評価試験済み製品の場合）",
+        "メーキャップ効果で肌印象を明るく見せる"
+      ]
+    },
+    {
+      "id": "yk-g09",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "免疫力(?:アップ|を高める)|自然治癒力(?:を高める)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "一般記事・ECでも健康食品や雑貨に免疫力向上を結びつけると薬機法違反になります。",
+      "safe_alternatives": [
+        "規則正しい生活とバランスの良い食事で健やかな毎日を支える",
+        "季節の変わり目のコンディション管理を意識した習慣"
+      ]
+    },
+    {
+      "id": "yk-g10",
+      "category": "yakkiho",
+      "industries": [
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "飲むだけで痩せる|脂肪燃焼(?:サプリ|効果)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "アフィリエイト記事やLPでの痩身断定は広告主・メディア双方の法令違反リスクです。",
+      "safe_alternatives": [
+        "運動・食事管理と組み合わせて続けやすい健康サポート食品",
+        "糖質・カロリーを意識する方の毎日の食習慣に"
+      ]
+    },
+    {
+      "id": "yk-g11",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "supplement",
+        "beauty_device",
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "(?:確実に|絶対に|必ず)(?:治る|効く|改善する|痩せる)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "効能効果の保証表現（確実・絶対・必ず）は医薬品であっても禁止される重度違反です。",
+      "safe_alternatives": [
+        "毎日のケアを無理なく続けやすい設計でコンディションを整える",
+        "使用感には個人差がありますが、続けやすさにこだわった処方です"
+      ]
+    },
+    {
+      "id": "yk-g12",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "supplement",
+        "beauty_device",
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "副作用(?:は一切ありません|ゼロで安心)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "安全性の絶対保証は適正広告基準で禁止されています。",
+      "safe_alternatives": [
+        "品質管理基準に沿って製造（※体質・肌質に合わない場合は使用を中止）",
+        "パッチテスト・アレルギーテスト等の実施範囲と注釈を正確に記載"
+      ]
+    },
+    {
+      "id": "yk-g13",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "supplement",
+        "beauty_device",
+        "general_ec"
+      ],
+      "severity": "medium",
+      "pattern_source": "ビフォーアフター|使用前(?:と|・)使用後",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "使用前後の比較写真・体験談で効能効果（シミ消失・大幅減量等）を保証すると薬機法違反リスクが高いです。",
+      "safe_alternatives": [
+        "テクスチャーや使い心地、メーキャップによる仕上がり印象の違いを紹介",
+        "※比較を載せる場合は条件を揃え、効能保証にならない表現へ調整する"
+      ]
+    },
+    {
+      "id": "yk-g14",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "supplement"
+      ],
+      "severity": "medium",
+      "pattern_source": "(?:個人の感想|体感)ですが.{0,20}(?:治りました|消えました|痩せました)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "「※個人の感想です」の打ち消し表示を付けても、薬機法NG効能（治った・消えた・痩せた）の免責にはなりません。",
+      "safe_alternatives": [
+        "使用感（テクスチャー・香り・飲みやすさ・続けやすさ）の感想に留める",
+        "「しっとりした使い心地で毎日のケアが楽しみになった」等へ変更"
+      ]
+    },
+    {
+      "id": "yk-g15",
+      "category": "yakkiho",
+      "industries": [
+        "cosmetics",
+        "supplement",
+        "beauty_device",
+        "general_ec"
+      ],
+      "severity": "high",
+      "pattern_source": "厚生労働省(?:お墨付き|公認の効果|推奨)",
+      "pattern_flags": "g",
+      "law_ref": "薬機法第66条・第68条（医薬品・医療機器的な効能暗示）",
+      "reason_ja": "行政機関による公認・推薦を誤認させる表現は医薬品等適正広告基準で厳禁です。",
+      "safe_alternatives": [
+        "医薬部外品（承認取得済み）／機能性表示食品（届出番号：○○）と事実のみ記載",
+        "定められた基準に沿って製造・品質管理を行っています"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "japan-yakkiho-keihyo-ai-rules-2026",
+  "version": "2026.1.0",
+  "description": "2026 Japanese Yakkiho (160), Keihyo/Stema/Enjo (105), and Japanese AI writing fingerprints (88) open dataset (JSON/CSV) and zero-dependency ESM screening engine.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src/",
+    "data/",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff",
+    ".zenodo.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "homepage": "https://aibunshouhantei.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aibunshouhantei/japan-yakkiho-keihyo-ai-rules-2026.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aibunshouhantei/japan-yakkiho-keihyo-ai-rules-2026/issues"
+  },
+  "keywords": [
+    "japan",
+    "yakkiho",
+    "keihyo",
+    "stealth-marketing",
+    "japanese-nlp",
+    "ai-text-detection",
+    "open-data",
+    "javascript",
+    "esm"
+  ],
+  "license": "MIT"
+}
